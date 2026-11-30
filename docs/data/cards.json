@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "खीचड़ो",
+    "word_transliteration": "Kheechdo",
+    "theme": "Kitchen, Food & Street Snacks (Ransoi, Chatkara & Mitthan)",
+    "item_type": "Word",
+    "meaning": "Hearty slow-cooked pearl millet and ghee porridge.",
+    "cultural_vibe": "The ultimate comfort food of Marwar, traditionally simmered for hours in earthen pots and served with dollops of homemade ghee and lehsun ki chutney.",
+    "dialogue_marwari": "अरे छोरा, आज तो ठंड में गरमा-गरम बाजरे रो खीचड़ो और देसी घी बणायो है, जीम ले!",
+    "dialogue_english": "Hey son, today for the cold weather I've made hot pearl millet kheechdo and homemade ghee, come eat!",
+    "family_prompt": "Did Baa or Dadi make your Kheechdo with buttermilk (chaas) or milk? Share your favorite memory of eating it!",
+    "date": "2026-11-30"
+  },
+  {
     "word_devanagari": "सांकळ",
     "word_transliteration": "Saankal",
     "theme": "Vintage Artifacts & Sunday Wisdom",
