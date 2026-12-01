@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "आक्खो-दिन",
+    "word_transliteration": "Aakkho-Din",
+    "theme": "Daily Expressive Words (Bhaav-Boli)",
+    "item_type": "Word",
+    "meaning": "The entire, non-stop span of the day",
+    "cultural_vibe": "Reflects the bustling rhythm of Marwari households where chores, chatter, and warmth flow continuously from sunrise to sunset.",
+    "dialogue_marwari": "अरे छोरा, आक्खो-दिन फोन में ही लाद्यों रवे, थोड़ो काम भी कर ले!",
+    "dialogue_english": "Oh son, you stay glued to the phone the entire day, do some chores too!",
+    "family_prompt": "Who in your house spends 'aakkho-din' on video calls or working? Tag them below!",
+    "date": "2026-12-01"
+  },
+  {
     "word_devanagari": "खीचड़ो",
     "word_transliteration": "Kheechdo",
     "theme": "Kitchen, Food & Street Snacks (Ransoi, Chatkara & Mitthan)",
