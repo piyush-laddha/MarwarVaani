@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "राड़",
+    "word_transliteration": "Raad",
+    "theme": "Humor, Jibes & Teasing (Mehna-Tona / Thitholi)",
+    "item_type": "Word",
+    "meaning": "A trivial squabble or bickering between siblings.",
+    "cultural_vibe": "In Marwari homes, sibling rivalry isn't a battle—it's daily entertainment. A 'raad' usually starts over the TV remote and ends over who gets the last piece of besan chakki.",
+    "dialogue_marwari": "अरे छोरा-छोरी, फेर सुरा कर दी राड़! टीवी रा रिमोट खातिर कदै सुरा शान्ति कोनी राख्यौ?",
+    "dialogue_english": "Oh kids, you started bickering again! Can't you ever keep the peace over the TV remote?",
+    "family_prompt": "Who in the house starts the maximum 'raad' over silly things today? Tag them below!",
+    "date": "2026-12-02"
+  },
+  {
     "word_devanagari": "आक्खो-दिन",
     "word_transliteration": "Aakkho-Din",
     "theme": "Daily Expressive Words (Bhaav-Boli)",
