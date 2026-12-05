@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "मूसळ",
+    "word_transliteration": "Moosal",
+    "theme": "Personalities & Quirky Habits (Aadmeyan Ri Fitrat)",
+    "item_type": "Word",
+    "meaning": "A blunt, tactless person who blurts things out without social grace.",
+    "cultural_vibe": "Derived from 'moosli' (a heavy wooden pestle used for pounding grain), this term describes someone whose speech is as heavy and unrefined as a pounding tool.",
+    "dialogue_marwari": "अरे छोरा, थारे बानो सूं बोलण री ढंग कोनी; बिल्कुल मूसळ जिसा बड़बड़ कर देवे है!",
+    "dialogue_english": "Oh son, your uncle doesn't know how to speak with manners; he just blurts things out completely tactlessly like a heavy pestle!",
+    "family_prompt": "Who in our extended family is affectionately known for being the 'Moosal' who speaks pure, unfiltered truth?",
+    "date": "2026-12-05"
+  },
+  {
     "word_devanagari": "आंधा बांटे रेवड़ी",
     "word_transliteration": "Aandha Baante Revdi",
     "theme": "Classic Idioms & Witty Sayings (Kahawat & Muhavra)",
