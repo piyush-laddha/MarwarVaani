@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "हांजी-हांजी",
+    "word_transliteration": "Haanji-Haanji",
+    "theme": "Daily Expressive Words (Bhaav-Boli)",
+    "item_type": "Phrase",
+    "meaning": "Polite, respectful, and agreeable assent used primarily while addressing elders.",
+    "cultural_vibe": "In Marwari culture, repeating 'haanji' is the ultimate gesture of 'Adab' and 'Lihaaz' (respect and deference), reflecting the deep-rooted sanskars of listening patiently to elders without talking back.",
+    "dialogue_marwari": "दादी: बेटा, बळता सूरज ऊन में मत फिरो।\nपोतो: हांजी-हांजी दादीसा, बस अंदर ही आ रिया हूँ।",
+    "dialogue_english": "Grandmother: Son, don't roam around in the scorching sun.\nGrandson: Yes, absolutely, Dadi sa, I am coming right inside.",
+    "family_prompt": "Who in our family always says 'haanji-haanji' the sweetest when elders give advice? Tag them below!",
+    "date": "2026-12-08"
+  },
+  {
     "word_devanagari": "अरगळ",
     "word_transliteration": "Argal",
     "theme": "Vintage Artifacts & Sunday Wisdom (Ghar Ri Cheezan & Gyan)",
