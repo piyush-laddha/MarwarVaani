@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "डबलो",
+    "word_transliteration": "Dablo",
+    "theme": "Vintage Artifacts & Sunday Wisdom (Ghar Ri Cheezan & Gyan)",
+    "item_type": "Word",
+    "meaning": "A classic vintage tin box endlessly repurposed for storing household items.",
+    "cultural_vibe": "The immortal Indian tin box—usually from regal butter cookies or sweets—that outlives its contents by decades, becoming the official vault for sewing kits, old photographs, and lost buttons.",
+    "dialogue_marwari": "अरे बागो! बणसा रे ब्याव वाळा बिस्कुट को डबलो कठे राख्योजे? म्हाने सुई-धागो मेलणो है।",
+    "dialogue_english": "Hey child! Where did you keep that tin box from Bansa's wedding biscuits? I need to put my sewing kit in it.",
+    "family_prompt": "What precious secret or random knick-knack is currently hiding inside the 'Dablo' in your home?",
+    "date": "2026-12-13"
+  },
+  {
     "word_devanagari": "उतावळियो",
     "word_transliteration": "Utaawliyo",
     "theme": "Personalities & Quirky Habits (Aadmeyan Ri Fitrat)",
