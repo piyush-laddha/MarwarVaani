@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "सांगरी",
+    "word_transliteration": "Sangri",
+    "theme": "Kitchen, Food & Street Snacks (Ransoi, Chatkara & Mitthan)",
+    "item_type": "Word",
+    "meaning": "Edible pods of the Khejri tree, key ingredient in Marwari cuisine.",
+    "cultural_vibe": "The pride of Marwar, sun-dried desert beans that taste like home and carry the resilience of our Thar sands.",
+    "dialogue_marwari": "दादी: बेटा, आज रसोई में केर-सांगरी री सब्जी बनाई है, रोटी गरमा-गरम खा ले!",
+    "dialogue_english": "Grandma: Son, I've made Ker-Sangri sabzi today, eat it hot with fresh rotis!",
+    "family_prompt": "Who all are craving Dadi's special Ker-Sangri right now? Drop a 🫘 if it's your absolute favorite!",
+    "date": "2026-12-14"
+  },
+  {
     "word_devanagari": "डबलो",
     "word_transliteration": "Dablo",
     "theme": "Vintage Artifacts & Sunday Wisdom (Ghar Ri Cheezan & Gyan)",
