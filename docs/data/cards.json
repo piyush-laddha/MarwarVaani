@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "लंद-फंद",
+    "word_transliteration": "Land-Fand",
+    "theme": "Humor, Jibes & Teasing (Mehna-Tona / Thitholi)",
+    "item_type": "Idiom",
+    "meaning": "Shady shortcuts or clever excuses to avoid hard work.",
+    "cultural_vibe": "A classic Marwari parental weapon deployed the second a teenager invents a 'scientific reason' why they can't fold their laundry or clean their room.",
+    "dialogue_marwari": "अरे छोरा! पढ़ाई सु बचण खातिर थारा कूण सा लंद-फंद चाल रिया है?",
+    "dialogue_english": "Hey boy! What shady shortcuts and clever excuses are you running to avoid studying?",
+    "family_prompt": "What's the funniest 'land-fand' excuse you've ever used (or caught someone using) to skip chores?",
+    "date": "2026-12-16"
+  },
+  {
     "word_devanagari": "झट-पट",
     "word_transliteration": "Jhat-Pat",
     "theme": "Daily Expressive Words (Bhaav-Boli)",
