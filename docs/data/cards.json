@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "गुड़ खाय गुलगुलां सूं परहेज",
+    "word_transliteration": "Gud Khaay Gulgulan Soon Parhez",
+    "theme": "Classic Idioms & Witty Sayings (Kahawat & Muhavra)",
+    "item_type": "Idiom",
+    "meaning": "Eating raw sugar while avoiding sweets made from it; selective hypocrisy.",
+    "cultural_vibe": "A classic Marwari jibe at people who pretend to be strict about minor things while indulging heavily in the main source themselves!",
+    "dialogue_marwari": "दादी: 'रमेश केव है म्हारो ब्याव साै सौ कोस दूर है पण खुद रोज रसगुल्ला ठोक रिया है... इणने कैवे गुड़ खाय गुलगुलां सूं परहेज!'",
+    "dialogue_english": "Grandma: 'Ramesh says he avoids sweets, but he secretly gorges on rasgullas every day... that's like eating raw sugar while avoiding sweet dumplings!'",
+    "family_prompt": "Have you ever caught someone in your family being hypocritical like this? Drop a funny story!",
+    "date": "2026-12-18"
+  },
+  {
     "word_devanagari": "बंधेज",
     "word_transliteration": "Bandhej",
     "theme": "Customs, Rituals & Superstitions (Reet-Rivaz & Shagun)",
