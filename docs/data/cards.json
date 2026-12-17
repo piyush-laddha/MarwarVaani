@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "बंधेज",
+    "word_transliteration": "Bandhej",
+    "theme": "Customs, Rituals & Superstitions (Reet-Rivaz & Shagun)",
+    "item_type": "Word",
+    "meaning": "Traditional Rajasthani tie-dye textile art creating intricate auspicious patterns.",
+    "cultural_vibe": "Bandhej is not just fabric; it is the vibrant heartbeat of Marwari celebrations, symbolizing marital bliss and festive joy.",
+    "dialogue_marwari": "अरे बन्नासा, ब्याव वास्ते लाल पीळो बंधेज को साफा मंगा लिया के नी?",
+    "dialogue_english": "Hey groom-to-be, have you ordered the traditional red and yellow Bandhej safa for the wedding?",
+    "family_prompt": "Who still has their wedding Bandhej outfit safely packed away in the trunk? Send a picture!",
+    "date": "2026-12-17"
+  },
+  {
     "word_devanagari": "लंद-फंद",
     "word_transliteration": "Land-Fand",
     "theme": "Humor, Jibes & Teasing (Mehna-Tona / Thitholi)",
