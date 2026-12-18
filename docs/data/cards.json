@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "आलसी-मियां",
+    "word_transliteration": "Aalsi-Miyaan",
+    "theme": "Personalities & Quirky Habits (Aadmeyan Ri Fitrat)",
+    "item_type": "Idiom",
+    "meaning": "The legendary procrastinator who loves sleeping in and avoids physical work.",
+    "cultural_vibe": "Affectionately used in Marwari households for anyone who treats bed as their permanent workstation, dodging chores with epic excuses.",
+    "dialogue_marwari": "अरे उठ जावौ अबे कत्ते सोवैलारा, हे आलसी-मियां! सूरज माथे आ ग्यो।",
+    "dialogue_english": "Oh, wake up now, how much longer will you sleep, you legendary sleeper! The sun is right overhead.",
+    "family_prompt": "Who is the official 'Aalsi-Miyaan' of our family who needs three alarms just to wake up?",
+    "date": "2026-12-19"
+  },
+  {
     "word_devanagari": "गुड़ खाय गुलगुलां सूं परहेज",
     "word_transliteration": "Gud Khaay Gulgulan Soon Parhez",
     "theme": "Classic Idioms & Witty Sayings (Kahawat & Muhavra)",
