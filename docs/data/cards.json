@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "लोटियो",
+    "word_transliteration": "Lotiyo",
+    "theme": "Vintage Artifacts & Sunday Wisdom (Ghar Ri Cheezan & Gyan)",
+    "item_type": "Word",
+    "meaning": "The small, rounded brass water vessel carried everywhere",
+    "cultural_vibe": "An indispensable companion of rural Marwar homes, symbolizing purity, hospitality, and constant hydration under the desert sun.",
+    "dialogue_marwari": "अरे बेटा, सुबह उठ्गी ठांई बातां करता-करता पैली थारै दादाजी ने लोटिया सूं पाणी भर'र दीजो।",
+    "dialogue_english": "Hey child, first thing in the morning while chatting, give freshly filled water from the lotiyo to your grandfather.",
+    "family_prompt": "Do you remember seeing a brass lotiyo in your grandparents' house, or what do you use nowadays instead?",
+    "date": "2026-12-20"
+  },
+  {
     "word_devanagari": "आलसी-मियां",
     "word_transliteration": "Aalsi-Miyaan",
     "theme": "Personalities & Quirky Habits (Aadmeyan Ri Fitrat)",
