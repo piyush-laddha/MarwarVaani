@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "खाखरा",
+    "word_transliteration": "Khakhra",
+    "theme": "Kitchen, Food & Street Snacks (Ransoi, Chatkara & Mitthan)",
+    "item_type": "Word",
+    "meaning": "Crisp, thin roasted wheat flatbread enjoyed as a dry snack.",
+    "cultural_vibe": "A Marwari travel essential and tea-time savior, carefully packed by Ba (mothers) for long train journeys.",
+    "dialogue_marwari": "चाय में बोळबा सारू थोड़ा सा खाखरा आछी तरी सू सेक'र डब्बी मेंल दे।",
+    "dialogue_english": "Roast some khakhra nicely and put them in the box to dip in our tea.",
+    "family_prompt": "Who in the family packs the most khakhras for a road trip? Tag them below!",
+    "date": "2026-12-21"
+  },
+  {
     "word_devanagari": "लोटियो",
     "word_transliteration": "Lotiyo",
     "theme": "Vintage Artifacts & Sunday Wisdom (Ghar Ri Cheezan & Gyan)",
