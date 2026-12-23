@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "मोड़",
+    "word_transliteration": "Mod",
+    "theme": "Customs, Rituals & Superstitions (Reet-Rivaz & Shagun)",
+    "item_type": "Word",
+    "meaning": "The traditional ceremonial crown worn by the groom during Rajasthani weddings.",
+    "cultural_vibe": "Made of bamboo, sola pith, and colorful threads, the 'Mod' represents royalty and auspicious new beginnings for the groom.",
+    "dialogue_marwari": "अरे बन्ना सा, थारै माथै मोड़ कैसो चोखो लाग रीयो है! ब्याव री रोनक ही निराळी है।",
+    "dialogue_english": "Oh Groom, the ceremonial crown looks so wonderful on you! The wedding radiance is truly unique.",
+    "family_prompt": "Who in our family still has a photo wearing the traditional Mod? Share your throwback pictures below!",
+    "date": "2026-12-24"
+  },
+  {
     "word_devanagari": "ठिठोली",
     "word_transliteration": "Thitholi",
     "theme": "Humor, Jibes & Teasing (Mehna-Tona / Thitholi)",
