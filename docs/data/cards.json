@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "आप मरिया बिना सुरग नी",
+    "word_transliteration": "Aap Mariya Bina Surag Ni",
+    "theme": "Classic Idioms & Witty Sayings (Kahawat & Muhavra)",
+    "item_type": "Idiom",
+    "meaning": "You cannot reach heaven unless you die yourself; self-effort is essential.",
+    "cultural_vibe": "A classic Marwari philosophical retort reminding us that no one else can do your hard work for you.",
+    "dialogue_marwari": "दादी: बेटा, खाली भगवान भरोसे मत बैठो। आप मरिया बिना सुरग नी मिले!",
+    "dialogue_english": "Grandmother: Son, don't just rely on fate. You have to put in your own effort to succeed!",
+    "family_prompt": "What is one goal you achieved entirely through your own hard work recently? Share with the family!",
+    "date": "2026-12-25"
+  },
+  {
     "word_devanagari": "मोड़",
     "word_transliteration": "Mod",
     "theme": "Customs, Rituals & Superstitions (Reet-Rivaz & Shagun)",
