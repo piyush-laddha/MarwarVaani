@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "जीमण-वीर",
+    "word_transliteration": "Jeeman-Veer",
+    "theme": "Personalities & Quirky Habits (Aadmeyan Ri Fitrat)",
+    "item_type": "Word",
+    "meaning": "The very first person to arrive whenever a feast or banquet is announced.",
+    "cultural_vibe": "In Marwari culture, weddings and community feasts (Goth) are grand affairs. The 'Jeeman-Veer' is that legendary uncle or neighbor who spots the tent being pitched and is miraculously seated in the first row before the serving spoons even come out!",
+    "dialogue_marwari": "अरे छोरा! ब्याव में जीमण रा वगत सूं पछेला मत रे'जो, पण आ देख म्हारा भाईसा तो पाछा 'जीमण-वीर' बण'र सगळा सू पेला पंगत में बैठिया है!",
+    "dialogue_english": "Hey kids! Don't lag behind when it's time for the wedding feast, but look here—my brother has once again become the 'Jeeman-Veer' and is sitting in the very first row!",
+    "family_prompt": "Tag that one 'Jeeman-Veer' in our family who always reaches the dining hall before the hosts even say 'Ram Ram'!",
+    "date": "2026-12-26"
+  },
+  {
     "word_devanagari": "आप मरिया बिना सुरग नी",
     "word_transliteration": "Aap Mariya Bina Surag Ni",
     "theme": "Classic Idioms & Witty Sayings (Kahawat & Muhavra)",
