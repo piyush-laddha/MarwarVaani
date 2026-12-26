@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "चरखो",
+    "word_transliteration": "Charkho",
+    "theme": "Vintage Artifacts & Sunday Wisdom (Ghar Ri Cheezan & Gyan)",
+    "item_type": "Word",
+    "meaning": "Traditional wooden spinning wheel symbolizing self-reliance, patience, and heritage.",
+    "cultural_vibe": "Echoing the rhythm of rural Marwar, the charkho represents mindful living and the dignity of handmade grace on haveli verandas.",
+    "dialogue_marwari": "दादी: बेटा, थारे दादाजी रोज सुबह चरखा पर सूत कांतता, उण सूं धैर्य आवे।",
+    "dialogue_english": "Grandmother: Son, your grandfather used to spin yarn on the charkho every morning; it brings patience.",
+    "family_prompt": "Have any of you ever tried spinning thread on a traditional charkho? Share your memories or thoughts!",
+    "date": "2026-12-27"
+  },
+  {
     "word_devanagari": "जीमण-वीर",
     "word_transliteration": "Jeeman-Veer",
     "theme": "Personalities & Quirky Habits (Aadmeyan Ri Fitrat)",
