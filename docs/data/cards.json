@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "काकड़ो",
+    "word_transliteration": "Kaakdo",
+    "theme": "Kitchen, Food & Street Snacks (Ransoi, Chatkara & Mitthan)",
+    "item_type": "Word",
+    "meaning": "Sun-ripened dry wild desert cucumber used in traditional Rajasthani kitchens.",
+    "cultural_vibe": "Foraged from sandy dunes and sun-dried on thatched roofs, kaakdo is a proud symbol of Marwar's resourceful drought-cooking heritage.",
+    "dialogue_marwari": "दादीजी बोलीं—'आज राबड़ी के सागै काकड़्या री सूखी सब्जी बनाऊं, खावणिया उंगलियां चाटता रह जावसी!'",
+    "dialogue_english": "Grandma said—'Today I will make a dry curry of desert cucumber with millet porridge; whoever eats it will keep licking their fingers!'",
+    "family_prompt": "Did Baa or Dadi ever pack sun-dried desert veggies like kaakdo or kachri in your luggage back to the city?",
+    "date": "2026-12-28"
+  },
+  {
     "word_devanagari": "चरखो",
     "word_transliteration": "Charkho",
     "theme": "Vintage Artifacts & Sunday Wisdom (Ghar Ri Cheezan & Gyan)",
