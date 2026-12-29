@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "बखेड़ो",
+    "word_transliteration": "Bakhedo",
+    "theme": "Daily Expressive Words (Bhaav-Boli)",
+    "item_type": "Word",
+    "meaning": "An unnecessary mess, chaotic situation, or complicated fuss.",
+    "cultural_vibe": "In Marwari households, any avoidable drama or complex household tangle is affectionately labeled a 'bakhedo'. It captures our knack for theatrical exaggeration of daily chaos!",
+    "dialogue_marwari": "दादी: 'बिना बात को बखेड़ो मत बनाओ, प्यार सू काम निकालो।'",
+    "dialogue_english": "Grandmother: 'Don't make an unnecessary fuss out of nothing, handle things with love.'",
+    "family_prompt": "What is the funniest 'bakhedo' your family sorted out together this week?",
+    "date": "2026-12-29"
+  },
+  {
     "word_devanagari": "काकड़ो",
     "word_transliteration": "Kaakdo",
     "theme": "Kitchen, Food & Street Snacks (Ransoi, Chatkara & Mitthan)",
