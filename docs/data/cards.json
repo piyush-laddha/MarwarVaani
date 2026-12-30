@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "पेहरावणी",
+    "word_transliteration": "Pehravni",
+    "theme": "Customs, Rituals & Superstitions (Reet-Rivaz & Shagun)",
+    "item_type": "Word",
+    "meaning": "Traditional gifting of clothes to visiting relatives during weddings or festivals.",
+    "cultural_vibe": "Pehravni is the heartbeat of Marwari hospitality, symbolizing respect, warmth, and lifelong familial bonds through meticulously chosen attire.",
+    "dialogue_marwari": "अरे ब्याई सा आया है, पेहरावणी की तैयारी पक्की कर ली नी?",
+    "dialogue_english": "Oh, the respected relatives have arrived, have you finalized the preparations for 'Pehravni'?",
+    "family_prompt": "What is your fondest memory of receiving or giving Pehravni at a family gathering?",
+    "date": "2026-12-31"
+  },
+  {
     "word_devanagari": "लफड़ो",
     "word_transliteration": "Lafdo",
     "theme": "Humor, Jibes & Teasing (Mehna-Tona / Thitholi)",
