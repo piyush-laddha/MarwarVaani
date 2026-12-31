@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "एक काकड़ रो काकड़ो",
+    "word_transliteration": "Ek Kaakad Ro Kaakdo",
+    "theme": "Classic Idioms & Witty Sayings (Kahawat & Muhavra)",
+    "item_type": "Idiom",
+    "meaning": "People sharing identical quirks or temperament, cut from the very same cloth.",
+    "cultural_vibe": "'Kaakad' marks village borders in Rajasthan. Elders cheekily use this phrase when relatives or neighbors display the exact same stubborn habits or unmistakable regional temper.",
+    "dialogue_marwari": "म्हे तो जाणतो कि खाली काकोसा ही अती मगजमारी करे, पण वांरो भाई बी व्यानको ई निकळ्यो! साची केवे—एक काकड़ रो काकड़ो!",
+    "dialogue_english": "I thought only uncle argues this stubbornly, but his cousin turned out just like him! Truly said—cut from the same village soil!",
+    "family_prompt": "What is one funny quirk or habit that everyone from our hometown or maternal side shares without fail?",
+    "date": "2027-01-01"
+  },
+  {
     "word_devanagari": "पेहरावणी",
     "word_transliteration": "Pehravni",
     "theme": "Customs, Rituals & Superstitions (Reet-Rivaz & Shagun)",
