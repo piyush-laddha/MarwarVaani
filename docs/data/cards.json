@@ -1,5 +1,17 @@
 [
   {
+    "word_devanagari": "शकी-मिजाज",
+    "word_transliteration": "Shaki-Mijaaz",
+    "theme": "Personalities & Quirky Habits (Aadmeyan Ri Fitrat)",
+    "item_type": "Word",
+    "meaning": "A perpetually suspicious investigator who doubts everyone's intentions.",
+    "cultural_vibe": "Every Marwari extended family has that one uncle who cross-examines every delivery boy and tracks expenses like a CBI officer!",
+    "dialogue_marwari": "अरे भाई, ई शकी-मिजाज सूँ बच'र रियो, यो तो आवे-जावे हर एक री पूछताछ कर लेवे कै कट्ठू आयाओ अर काई काम हो!",
+    "dialogue_english": "Oh brother, stay away from this suspicious investigator; he cross-examines everyone who comes and goes about where they came from and why!",
+    "family_prompt": "Tag that one 'Shaki-Mijaaz' detective in our family who always asks 'Ye parcel kiska aaya hai?'!",
+    "date": "2027-01-02"
+  },
+  {
     "word_devanagari": "एक काकड़ रो काकड़ो",
     "word_transliteration": "Ek Kaakad Ro Kaakdo",
     "theme": "Classic Idioms & Witty Sayings (Kahawat & Muhavra)",
